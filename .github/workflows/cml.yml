@@ -1,16 +1,7 @@
 name: CML Pipeline
 
-on:
-  push:
-    branches: [ main ]
-  pull_request:
-    branches: [ main ]
-
-# 1) Permissions suffisantes pour écrire des commentaires
-permissions:
-  contents: write
-  pull-requests: write
-  issues: write
+on: [push]
+permissions: write-all
 
 jobs:
   train-and-report:
